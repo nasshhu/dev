@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField>
+    <fullName> Delivery_Date__c</fullName>
+    <type>Date</type>
+    <inlineHelpText/>
+    <required>false</required>
+    <description>project date</description>
+    <label>Delivery Date</label>
+    <securityClassification>Internal</securityClassification>
+</CustomField>

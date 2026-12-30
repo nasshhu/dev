@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>Initiative__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>Initiative__c.Start_Date__c</members>
+        <members>Initiative__c.Status__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>Initiative__c</members>
+        <name>CustomTab</name>
+    </types>
+    <types>
+        <members>Initiative_User</members>
+        <name>PermissionSet</name>
+    </types>
+    <types>
+        <members>InitiativeService</members>
+        <members>InitiativeServiceTest</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>InitiativeTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+    <types>
+        <members>initiativeCard</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <version>62.0</version>
+</Package>
